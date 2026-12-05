@@ -1,0 +1,10 @@
+{
+  "name": "dosipan",
+  "version": "1.0.0",
+  "mcpServers": {
+    "dosipan": {
+      "type": "http",
+      "url": "https://dosipan.kr/mcp"
+    }
+  }
+}
